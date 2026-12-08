@@ -157,7 +157,7 @@ function toyBox(canvas) {
   /* grab with a spring joint, the way a physics editor's mouse picker works */
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), plane = new THREE.Plane(), hit = new THREE.Vector3(), camDir = new THREE.Vector3();
   const hand = new CANNON.Body({ mass: 0 }); hand.collisionFilterGroup = 0; hand.collisionFilterMask = 0; world.addBody(hand);
-  let joint = null, held = null, downAt = 0, downXY = null, playing = false, tidying = 0;
+  let joint = null, held = null, downAt = 0, downXY = null, playing = true, tidying = 0;
   function setRay(e) { const r = canvas.getBoundingClientRect(); ndc.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1); ray.setFromCamera(ndc, cam); }
   function pick(e) { setRay(e); const h = ray.intersectObjects(toys.map((t) => t.mesh), true)[0]; return h ? { toy: toys[h.object.userData.toy], point: h.point } : null; }
   canvas.addEventListener("pointerdown", (e) => {
@@ -247,7 +247,7 @@ function toyBox(canvas) {
   };
 }
 
-/* ---------- the UNICUS footer: static toy blocks, rendered once ---------- */
+/* ---------- the UNICUS footer: toy blocks that turn together in sync ---------- */
 function footerBlocks(canvas) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(DPR); renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -269,7 +269,18 @@ function footerBlocks(canvas) {
     cam.position.set(0, 1.4 + dist * .22, dist); cam.lookAt(0, .55, 0); cam.updateProjectionMatrix();
     renderer.render(scene, cam);
   }
-  draw(); addEventListener("resize", draw);
+  addEventListener("resize", draw); draw();
+  // all six cubes turn together: a quarter-turn flip every few seconds, perfectly in sync
+  const cubes = scene.children.filter((o) => o.isMesh && o.geometry.type === "BoxGeometry"), base = cubes.map((c) => c.rotation.y);
+  let vis = false, run = false;
+  function loop() {
+    if (!vis) { run = false; return; } run = true;
+    const t = performance.now() / 1000, cyc = 3.2, k = (t % cyc) / cyc, turn = Math.floor(t / cyc);
+    const e = k < .45 ? 0 : Math.min(1, (k - .45) / .4), ease = e < .5 ? 4 * e * e * e : 1 - Math.pow(-2 * e + 2, 3) / 2;
+    cubes.forEach((c, i) => { c.rotation.y = base[i] + (turn + ease) * Math.PI / 2; c.position.y = .525 + Math.sin(ease * Math.PI) * .25; });
+    renderer.render(scene, cam); requestAnimationFrame(loop);
+  }
+  new IntersectionObserver((en) => { vis = en[0].isIntersecting; if (vis && !run) loop(); }).observe(canvas);
 }
 
 async function init() {

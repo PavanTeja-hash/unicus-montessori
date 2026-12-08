@@ -43,11 +43,21 @@
 
   /* ---------- menu links and back to top: smooth scroll ---------- */
   function easeIO(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+  var pageEls = [document.querySelector("main"), document.querySelector(".foot")], moving = false;
+  function land(y) {
+    if (lenis) lenis.scrollTo(y, { immediate: true, force: true }); else window.scrollTo({ top: y, behavior: "instant" });
+    ScrollTrigger.update();
+  }
   function smoothTo(target) {
+    if (moving) return;
     var y = target === 0 ? 0 : Math.max(0, target.getBoundingClientRect().top + scrollY_() - 66);
-    var dist = Math.abs(y - scrollY_()), dur = Math.min(2.4, Math.max(.9, dist / 2600));
-    if (lenis) lenis.scrollTo(y, { duration: dur, easing: easeIO, force: true });
-    else window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
+    if (reduce) { land(y); return; }
+    var down = y > scrollY_(); moving = true;
+    // fake smooth scroll: the page whooshes out in the travel direction, we jump, the new section whooshes in
+    gsap.to(pageEls, { y: down ? -80 : 80, opacity: 0, filter: "blur(10px)", duration: .3, ease: "power2.in", onComplete: function () {
+      land(y);
+      gsap.fromTo(pageEls, { y: down ? 110 : -110, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: .65, ease: "power3.out", clearProps: "transform,filter,opacity", onComplete: function () { moving = false; ScrollTrigger.refresh(); } });
+    } });
   }
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
@@ -162,11 +172,6 @@
   /* ---------- philosophy list ---------- */
   gsap.from("#philo-list li", { x: -40, opacity: 0, duration: .9, stagger: .1, ease: "power3.out", scrollTrigger: { trigger: "#philo-list", start: "top 85%", once: true } });
   gsap.from(".philo__lead", { y: 24, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: ".philo__lead", start: "top 90%", once: true } });
-
-  /* ---------- toy box: show the rules first, then play ---------- */
-  var tbw = $("#toybox-wrap"), tbp = $("#tb-play");
-  if (tbp) tbp.addEventListener("click", function () { tbw.classList.add("is-playing"); window.dispatchEvent(new Event("toybox:play")); });
-  gsap.from(".tbintro > *", { y: 24, opacity: 0, duration: .8, stagger: .08, ease: "back.out(1.6)", scrollTrigger: { trigger: "#toybox-wrap", start: "top 75%", once: true } });
 
   /* ---------- alphabet marquee, 1.25x ---------- */
   var lr = $("#letters-row");
@@ -408,17 +413,24 @@
 
   /* quick sums */
   INIT.sums = function () {
-    var stars = 0, box = $("#sums-a");
+    var stars = 0, box = $("#sums-a"), seen = [];
+    function rnd(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+    function make() {
+      var max = stars < 5 ? 10 : stars < 12 ? 20 : stars < 25 ? 50 : 99, op = stars < 3 ? "+" : (Math.random() < .5 ? "+" : "-"), a, b;
+      if (op === "+") { a = rnd(1, max); b = rnd(1, max); } else { a = rnd(2, max); b = rnd(1, a - 1); }
+      return { q: a + " " + (op === "-" ? "−" : "+") + " " + b, ans: op === "+" ? a + b : a - b, key: a + op + b };
+    }
     function ask() {
-      var a = 1 + Math.floor(Math.random() * 5), b = 1 + Math.floor(Math.random() * 5), ans = a + b, opts = [ans];
-      while (opts.length < 3) { var o = Math.max(1, ans + Math.floor(Math.random() * 7) - 3); if (opts.indexOf(o) < 0) opts.push(o); }
+      var p, tries = 0; do { p = make(); tries++; } while (seen.indexOf(p.key) >= 0 && tries < 50);
+      seen.push(p.key); if (seen.length > 200) seen.shift();
+      var opts = [p.ans], spread = Math.max(3, Math.round(p.ans * .25));
+      while (opts.length < 3) { var o = p.ans + rnd(-spread, spread); if (o >= 0 && opts.indexOf(o) < 0) opts.push(o); }
       opts.sort(function () { return Math.random() - .5; });
-      $("#sums-q").textContent = a + " + " + b + " = ?";
-      box.innerHTML = "";
+      $("#sums-q").textContent = p.q + " = ?"; box.innerHTML = "";
       opts.forEach(function (o) {
         var bt = document.createElement("button"); bt.type = "button"; bt.textContent = o;
         bt.addEventListener("click", function () {
-          if (o === ans) { bt.classList.add("ok"); stars++; $("#sums-s").textContent = stars; $("#sums-q").textContent = a + " + " + b + " = " + ans; setTimeout(ask, 900); }
+          if (o === p.ans) { bt.classList.add("ok"); stars++; $("#sums-s").textContent = stars; $("#sums-q").textContent = p.q + " = " + p.ans; setTimeout(ask, 850); }
           else { bt.classList.remove("no"); void bt.offsetWidth; bt.classList.add("no"); }
         });
         box.appendChild(bt);
