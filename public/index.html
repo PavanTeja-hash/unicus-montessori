@@ -4,257 +4,356 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Unicus Montessori | Preschool, Daycare &amp; Montessori in Bengaluru</title>
-<meta name="description" content="Unicus Montessori is a play school, preschool and daycare for children from 9 months to 10 years, with three branches in East Bengaluru. Trained Montessori teachers, 20:1 ratio, indoor and outdoor play.">
-<meta name="theme-color" content="#FAF5EC">
-<meta property="og:title" content="Unicus Montessori, Bengaluru">
-<meta property="og:description" content="Where little minds take their first steps. Play school, preschool and daycare in Kasthurinagar, Krishnarajapura and Horamavu.">
+<meta name="description" content="Unicus Montessori is a play school, preschool and daycare for children from 9 months to 10 years, with three branches in East Bengaluru: Kasthurinagar, Krishnarajapura and Horamavu.">
+<meta name="theme-color" content="#FFF9EF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=1">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Preschool","name":"Unicus Montessori","email":"contact@unicusmontessori.com","telephone":"+91 90000 00000","address":[{"@type":"PostalAddress","streetAddress":"DC 403, 3D Cross, East of NGEF Layout, Kasthurinagar","addressLocality":"Bengaluru","postalCode":"560016","addressCountry":"IN"},{"@type":"PostalAddress","streetAddress":"#B 51 Sri Mathrushri Kuteera, Samruddhi Layout, Medahalli Kadugodi Rd, Krishnarajapura","addressLocality":"Bengaluru","postalCode":"560049","addressCountry":"IN"},{"@type":"PostalAddress","streetAddress":"#34, HL No.230, 12th Cross, Banjara Layout, Horamavu Main Rd","addressLocality":"Bengaluru","postalCode":"560043","addressCountry":"IN"}]}</script>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://assets.mixkit.co">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Caveat:wght@500;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body class="is-loading">
 <a class="skip" href="#philo">Skip to content</a>
 
+<!-- hand-drawn doodle sprite + crayon "line boil" filter -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="boil" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1" result="n"><animate attributeName="seed" values="1;4;7;10" dur="0.52s" calcMode="discrete" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter>
+    <symbol id="d-sun" viewBox="0 0 100 100"><circle cx="50" cy="50" r="19" pathLength="1"/><path pathLength="1" d="M50 6v15M50 79v15M6 50h15M79 50h15M19 19l11 11M70 70l11 11M81 19L70 30M30 70L19 81"/><path pathLength="1" d="M43 47h.1M57 47h.1M43 56c4 4 10 4 14 0"/></symbol>
+    <symbol id="d-star" viewBox="0 0 100 100"><path pathLength="1" d="M50 8l12 27 29 3-22 19 7 29-26-15-26 15 7-29L9 38l29-3z"/></symbol>
+    <symbol id="d-cloud" viewBox="0 0 120 70"><path pathLength="1" d="M24 58c-13 0-18-16-6-22 0-14 18-20 26-10 6-14 30-14 34 2 14-4 26 8 20 20 8 6 4 18-6 18H24z"/></symbol>
+    <symbol id="d-plane" viewBox="0 0 100 70"><path pathLength="1" d="M6 34L94 6 62 64 46 42zM46 42L94 6M46 42l-4 20 12-12"/></symbol>
+    <symbol id="d-heart" viewBox="0 0 100 90"><path pathLength="1" d="M50 82C20 60 6 44 8 26 10 10 30 4 42 16l8 8 8-8c12-12 32-6 34 10 2 18-12 34-42 56z"/></symbol>
+    <symbol id="d-squig" viewBox="0 0 200 40"><path pathLength="1" d="M4 24c14-18 26 14 40 0s26-18 40 0 26 14 40 0 26-18 40 0 24 10 32 2"/></symbol>
+    <symbol id="d-flower" viewBox="0 0 100 110"><circle cx="50" cy="38" r="9" pathLength="1"/><path pathLength="1" d="M50 29c-6-18 12-18 0 0M59 38c18-6 18 12 0 0M50 47c6 18-12 18 0 0M41 38c-18 6-18-12 0 0M50 47v58M50 80c-12-8-20-2-22 4M50 90c12-8 20-2 22 4"/></symbol>
+    <symbol id="d-rain" viewBox="0 0 140 80"><path pathLength="1" d="M10 76a60 60 0 0 1 120 0M24 76a46 46 0 0 1 92 0M38 76a32 32 0 0 1 64 0"/></symbol>
+    <symbol id="d-house" viewBox="0 0 100 100"><path pathLength="1" d="M16 48L50 16l34 32M24 42v48h52V42M42 90V66h16v24M30 54h10v10H30z"/></symbol>
+    <symbol id="d-spiral" viewBox="0 0 100 100"><path pathLength="1" d="M50 50c0-4 6-4 6 0 0 8-12 8-12 0 0-12 18-12 18 0 0 16-24 16-24 0 0-20 30-20 30 0 0 24-36 24-36 0 0-28 42-28 42 0"/></symbol>
+    <symbol id="d-crayon" viewBox="0 0 120 30"><path d="M18 6h86a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H18L2 15z" fill="currentColor"/><path d="M30 6v18M92 6v18" stroke="rgba(0,0,0,.25)" stroke-width="3"/><path d="M2 15l8-4v8z" fill="rgba(0,0,0,.35)"/></symbol>
+    <symbol id="d-pencil" viewBox="0 0 140 26"><path d="M20 4h104v18H20L2 13z" fill="#FFC93C"/><path d="M124 4h12v18h-12z" fill="#FF7EB6"/><path d="M2 13l8-4v8z" fill="#26201C"/><path d="M20 4l-6 9 6 9" fill="#F3D7A8"/></symbol>
+  </defs>
+</svg>
+
 <div class="loader" id="loader" aria-hidden="true">
   <div class="loader__in">
-    <svg class="loader__u" viewBox="0 0 120 120" width="68" height="68"><circle class="lu-a" cx="60" cy="60" r="48" fill="none" stroke="#C8623E" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><circle class="lu-b" cx="60" cy="60" r="34" fill="none" stroke="#D4A447" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/><path class="lu-c" d="M38 50v26c0 12 9 22 22 22s22-10 22-22V50" fill="none" stroke="#2A2420" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
-    <p class="loader__w">Unicus Montessori</p>
-    <p class="loader__sub">Opening the door &hellip;</p>
+    <p class="loader__word" id="loader-word"><span style="--c:#F25C54">U</span><span style="--c:#F7934C">n</span><span style="--c:#FFC93C">i</span><span style="--c:#4CB879">c</span><span style="--c:#4C8DF6">u</span><span style="--c:#8E6CEF">s</span></p>
+    <div class="loader__draw"><svg class="loader__line" id="ld-svg" viewBox="0 0 200 40"><path id="ld-path" d="M4 24c14-18 26 14 40 0s26-18 40 0 26 14 40 0 26-18 40 0 24 10 32 2"/></svg><svg class="loader__pen" id="ld-pen" viewBox="0 0 140 26" aria-hidden="true"><use href="#d-pencil"/></svg></div>
+    <p class="loader__sub">Montessori &middot; Bengaluru</p>
   </div>
 </div>
 
 <header class="nav" id="nav">
   <a class="logo" href="#top" aria-label="Unicus Montessori, back to top">
-    <svg class="logo__m" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 18v10c0 5.5 4.5 10 10 10s10-4.5 10-10V18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span class="logo__m" aria-hidden="true"><i style="--c:#F25C54"></i><i style="--c:#FFC93C"></i><i style="--c:#4CB879"></i><i style="--c:#4C8DF6"></i></span>
     <span class="logo__t"><b>Unicus</b><span>Montessori &middot; Bengaluru</span></span>
   </a>
-  <nav class="nav__links" aria-label="Main"><a href="#philo">Philosophy</a><a href="#programs">Programs</a><a href="#day">A Day</a><a href="#campus">Campus</a><a href="#parents">Parents</a><a href="#branches">Branches</a></nav>
+  <nav class="nav__links" aria-label="Main"><a href="#philo">Our way</a><a href="#programs">Programs</a><a href="#day">A day</a><a href="#enrich">Activities</a><a href="#campus">Campus</a><a href="#branches">Branches</a></nav>
   <a class="nav__cta" href="#visit">Book a visit</a>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span></button>
   <i class="nav__prog" id="nav-prog" aria-hidden="true"></i>
 </header>
-<div class="mnav" id="mnav" hidden><a href="#philo">Philosophy</a><a href="#programs">Programs</a><a href="#day">A Day</a><a href="#enrich">Enrichment</a><a href="#campus">Campus</a><a href="#parents">Parents</a><a href="#branches">Branches</a><a href="#visit" class="mnav__cta">Book a visit</a></div>
+<div class="mnav" id="mnav" hidden><a href="#philo">Our way</a><a href="#programs">Programs</a><a href="#day">A day</a><a href="#enrich">Activities</a><a href="#campus">Campus</a><a href="#parents">Parents</a><a href="#branches">Branches</a><a href="#visit" class="mnav__cta">Book a visit</a></div>
 
 <main>
+<!-- HERO: real video of children on a slide -->
 <section class="hero" id="top" aria-labelledby="hero-title">
-  <canvas class="hero__3d" id="hero-3d" aria-hidden="true"></canvas>
+  <video class="hero__vid" id="hero-vid" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback poster="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&amp;fit=crop&amp;w=1920&amp;q=75" aria-hidden="true">
+    <source src="https://assets.mixkit.co/videos/48256/48256-720.mp4" type="video/mp4">
+    <source src="https://assets.mixkit.co/videos/48256/48256-360.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <svg class="dd hero__d1 boil" style="--k:#FFC93C"><use href="#d-sun"/></svg>
+  <svg class="dd hero__d2 boil" style="--k:#fff"><use href="#d-cloud"/></svg>
+  <svg class="dd hero__d3 boil" style="--k:#FF7EB6"><use href="#d-star"/></svg>
+  <svg class="dd hero__d4 boil" style="--k:#fff"><use href="#d-plane"/></svg>
   <div class="hero__copy">
-    <p class="kicker">Play school &middot; Preschool &middot; Daycare &middot; Bengaluru</p>
-    <h1 id="hero-title" class="hero__t"><span class="ln"><span>Where little</span></span><span class="ln"><span>minds take</span></span><span class="ln"><span>their <em>first</em> steps.</span></span></h1>
-    <p class="hero__sub">A warm Montessori environment for children from 9 months to 10 years. Trained teachers, small groups, real materials. Three branches in East Bengaluru.</p>
-    <div class="hero__cta"><a class="btn btn--filled" href="#visit">Book a visit <i class="arr">&rarr;</i></a><a class="btn btn--line" href="#programs">See the programs</a></div>
-  </div>
-  <p class="hero__hint" aria-hidden="true"><span class="hero__mouse"></span>Drag the blocks</p>
-  <div class="hero__scrib" aria-hidden="true">
-    <svg viewBox="0 0 240 60"><path d="M10 40 C 40 10, 80 60, 120 30 S 200 20, 230 40" fill="none" stroke="#C8623E" stroke-width="2.5" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" class="scrib"/></svg>
+    <p class="hero__kick">Play school &middot; Preschool &middot; Daycare</p>
+    <h1 id="hero-title" class="hero__t"><span class="ln"><span>Where little</span></span><span class="ln"><span>minds take their</span></span><span class="ln"><span><em>first</em> steps.</span></span></h1>
+    <p class="hero__sub">A warm Montessori home for children from 9 months to 10 years. Trained teachers, small groups, real materials and a lot of play. Three branches in East Bengaluru.</p>
+    <div class="hero__cta"><a class="btn btn--coral" href="#visit">Book a visit <i class="arr">&rarr;</i></a><a class="btn btn--glass" href="#day">Watch a day at Unicus</a></div>
   </div>
 </section>
 
 <section class="trust" aria-label="At a glance">
   <div class="wrap trust__row">
-    <div class="trust__cell"><b class="count" data-to="20">0</b><span>:1 teacher ratio</span></div>
-    <div class="trust__cell"><b class="count" data-to="3">0</b><span>branches in East Bengaluru</span></div>
-    <div class="trust__cell"><b class="count" data-to="9">0</b><span>months, the youngest we take</span></div>
-    <div class="trust__cell"><b>AMI</b><span>trained Montessori teachers</span></div>
+    <div class="trust__cell"><b><span class="count" data-to="20">20</span>:1</b><span>children per teacher</span></div>
+    <div class="trust__cell"><b class="count" data-to="3">3</b><span>branches in East Bengaluru</span></div>
+    <div class="trust__cell"><b><span class="count" data-to="9">9</span>m</b><span>youngest age we welcome</span></div>
+    <div class="trust__cell"><b><span class="count" data-to="6">6</span>+</b><span>activities beyond class</span></div>
   </div>
 </section>
 
+<!-- PHILOSOPHY + 3D TOY BOX -->
 <section class="philo" id="philo" aria-labelledby="philo-title">
-  <div class="wrap philo__grid">
-    <div>
-      <p class="kicker kicker--dk">The Unicus difference</p>
-      <h2 id="philo-title" class="h2">A complete, nurturing <em>home away from home</em>.</h2>
-    </div>
-    <div class="philo__txt">
-      <p class="lead rv">Children learn best when they feel safe, seen and free to try. Our rooms are built the Montessori way &mdash; child-height shelves, real materials, mixed-age groups, and the quiet to concentrate.</p>
-      <p class="rv">We add what works for Bengaluru parents today: a modern daycare, after-school classes for older children, and teachers who message you back.</p>
-      <ul class="philo__list rv">
-        <li><span>01</span><p>Small groups, one teacher for twenty.</p></li>
-        <li><span>02</span><p>Rooms you'd want to sit in yourself.</p></li>
-        <li><span>03</span><p>Honest updates, no sugar-coating.</p></li>
+  <svg class="dd philo__d1 boil" style="--k:#4C8DF6"><use href="#d-spiral"/></svg>
+  <div class="philo__grid">
+    <div class="philo__l">
+      <p class="kicker">The Unicus difference</p>
+      <h2 id="philo-title" class="h2">A nurturing <em>home</em> away from&nbsp;home.</h2>
+      <p class="philo__lead">Children learn best when they feel safe, seen and free to try. Our rooms are built the Montessori way: child-height shelves, real materials, mixed-age groups and the quiet to concentrate.</p>
+      <ul class="philo__list" id="philo-list">
+        <li style="--c:#F25C54"><span class="n">01</span><div><p>Small groups. One teacher for twenty.</p><em>No child gets lost in a crowd.</em></div><figure><img loading="lazy" alt="Children playing with toys in a bright classroom" src="https://images.unsplash.com/photo-1761208663763-c4d30657c910?auto=format&amp;fit=crop&amp;w=600&amp;q=75"></figure></li>
+        <li style="--c:#FFC93C"><span class="n">02</span><div><p>Rooms you would want to sit in.</p><em>Low shelves, real wood, natural light.</em></div><figure><img loading="lazy" alt="Preschool classroom in India with low shelves" src="https://images.unsplash.com/photo-1567746487267-f01cf9baae77?auto=format&amp;fit=crop&amp;w=600&amp;q=75"></figure></li>
+        <li style="--c:#4CB879"><span class="n">03</span><div><p>Honest daily updates.</p><em>You know what your child did, and tried.</em></div><figure><img loading="lazy" alt="Smiling young girl" src="https://images.unsplash.com/photo-1497486443155-158cceb6629a?auto=format&amp;fit=crop&amp;w=600&amp;q=75"></figure></li>
+        <li style="--c:#4C8DF6"><span class="n">04</span><div><p>Outdoor time, every single day.</p><em>Running, climbing, ball games, garden work.</em></div><figure><img loading="lazy" alt="Boys playing ball on grass" src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&amp;fit=crop&amp;w=600&amp;q=75"></figure></li>
       </ul>
+    </div>
+    <div class="toybox" id="toybox-wrap">
+      <canvas class="toybox__c" id="toybox" aria-label="Interactive toy box. Drag and throw the toys."></canvas>
+      <div class="tbintro" id="tb-intro">
+        <p class="tbintro__tag">It's a game</p>
+        <p class="tbintro__h">The toy box</p>
+        <ol class="tbintro__steps">
+          <li><b>1</b><span>Grab any toy with your mouse or finger</span></li>
+          <li><b>2</b><span>Fling it and let go to throw it</span></li>
+          <li><b>3</b><span>Tap a toy to make it jump</span></li>
+        </ol>
+        <button class="btn btn--coral" id="tb-play" type="button">Let's play <i class="arr">&rarr;</i></button>
+      </div>
+      <p class="toybox__chip" id="tb-chip">Drag to throw &middot; Tap to jump</p>
+      <button class="toybox__btn" id="toybox-tidy" type="button">Tidy up</button>
     </div>
   </div>
 </section>
 
 <div class="letters" aria-hidden="true">
-  <div class="letters__row" id="letters-row"><span>A</span><span>b</span><span>C</span><span>1</span><span>D</span><span>e</span><span>2</span><span>F</span><span>g</span><span>3</span><span>H</span><span>i</span><span>4</span><span>J</span><span>k</span><span>5</span><span>L</span><span>m</span><span>6</span><span>N</span><span>o</span><span>7</span><span>P</span></div>
+  <div class="letters__row" id="letters-row"><span>A</span><span>b</span><span>C</span><span>1</span><span>D</span><span>e</span><span>2</span><span>F</span><span>g</span><span>3</span><span>H</span><span>i</span><span>4</span><span>J</span><span>k</span><span>5</span><span>L</span><span>m</span><span>6</span><span>N</span><span>o</span><span>7</span><span>P</span><span>q</span><span>8</span><span>R</span><span>s</span><span>9</span></div>
 </div>
 
+<!-- PROGRAMS: tilt + video + flip cards -->
 <section class="prog" id="programs" aria-labelledby="prog-title">
+  <svg class="dd prog__d1 boil" style="--k:#FF7EB6"><use href="#d-heart"/></svg>
+  <svg class="dd prog__d2 boil" style="--k:#4CB879"><use href="#d-flower"/></svg>
   <div class="wrap prog__head">
     <p class="kicker">Programs</p>
-    <h2 id="prog-title" class="h2">From <em>crawling</em> to curious ten-year-olds.</h2>
-    <p class="prog__lede">Four programs, each built around what a child needs at that age. Pick the one that fits, or call us and we'll help you choose.</p>
+    <h2 id="prog-title" class="h2">From <em>crawling</em> to curious ten&#8209;year&#8209;olds.</h2>
+    <p class="prog__lede">Four programs, each built around what a child needs at that age. Hover a card to see it in action, tap it to turn it over.</p>
   </div>
-  <div class="wrap prog__grid">
-    <article class="pcard" data-age="9 mo &ndash; 2 yr">
-      <div class="pcard__big">9<sup>mo</sup>&ndash;2</div>
-      <h3>Daycare for the youngest</h3>
-      <p>A gentle, tactile day for crawlers and new walkers. Rest, play, feed, repeat &mdash; on your child's rhythm, not a classroom clock.</p>
-      <ul><li>Nap room</li><li>Feeding support</li><li>Soft play</li><li>Parent diary</li></ul>
+  <div class="wrap prog__grid" id="prog-grid">
+    <article class="pc" style="--c:#F25C54;--t:#FFE6DD" data-vid="16187" tabindex="0" aria-label="Daycare, 9 months to 2 years. Press to turn the card.">
+      <div class="pc__in">
+        <div class="pc__f">
+          <div class="pc__media"><img loading="lazy" alt="Mother holding a laughing child" src="https://images.unsplash.com/photo-1589169011402-8b2cbd1ee593?auto=format&amp;fit=crop&amp;w=900&amp;q=75"><video muted loop playsinline preload="none"></video><i class="pc__glare"></i></div>
+          <div class="pc__body"><span class="pc__age">9 months to 2 years</span><b class="pc__num">Daycare</b><h3>For the youngest ones</h3><p>Rest, play, feed, repeat. On your child's rhythm, not a classroom clock.</p><span class="pc__turn">Turn over &#8635;</span></div>
+        </div>
+        <div class="pc__b"><b class="pc__num">Daycare</b><ul><li>Separate nap room</li><li>Feeding support</li><li>Soft play corner</li><li>Daily parent diary</li><li>Hand-over notes at pick up</li></ul><a class="btn btn--ink" href="#visit">Visit this program</a><span class="pc__turn">Turn back &#8634;</span></div>
+      </div>
     </article>
-    <article class="pcard" data-age="1.5 &ndash; 2.5 yr">
-      <div class="pcard__big">1.5&ndash;2.5</div>
-      <h3>Toddler Montessori</h3>
-      <p>The first Montessori classroom. Pouring, sorting, dressing frames, language &mdash; the groundwork for everything that follows.</p>
-      <ul><li>Toddler environment</li><li>Language work</li><li>Practical life</li><li>Outdoor hour</li></ul>
+    <article class="pc" style="--c:#F7934C;--t:#FFF3CC" data-vid="16180" tabindex="0" aria-label="Toddler Montessori, 1.5 to 2.5 years. Press to turn the card.">
+      <div class="pc__in">
+        <div class="pc__f">
+          <div class="pc__media"><img loading="lazy" alt="Child stacking colourful blocks" src="https://images.unsplash.com/photo-1484820540004-14229fe36ca4?auto=format&amp;fit=crop&amp;w=900&amp;q=75"><video muted loop playsinline preload="none"></video><i class="pc__glare"></i></div>
+          <div class="pc__body"><span class="pc__age">1.5 to 2.5 years</span><b class="pc__num">Toddler</b><h3>The first classroom</h3><p>Pouring, sorting, dressing frames, first words. The groundwork for everything.</p><span class="pc__turn">Turn over &#8635;</span></div>
+        </div>
+        <div class="pc__b"><b class="pc__num">Toddler</b><ul><li>Toddler Montessori room</li><li>Language and songs</li><li>Practical life work</li><li>Outdoor hour</li><li>Potty training support</li></ul><a class="btn btn--ink" href="#visit">Visit this program</a><span class="pc__turn">Turn back &#8634;</span></div>
+      </div>
     </article>
-    <article class="pcard is-feat" data-age="2.5 &ndash; 6 yr">
-      <div class="pcard__big">2.5&ndash;6</div>
-      <h3>Primary Montessori</h3>
-      <p>A three-year journey through sensorial, language, maths, geography and culture. Children stay with the same guide and group, building depth, not pace.</p>
-      <ul><li>Full Montessori curriculum</li><li>Reading &amp; writing</li><li>Golden bead maths</li><li>Mixed-age community</li></ul>
+    <article class="pc" style="--c:#4CB879;--t:#E3F4EA" data-vid="5957" tabindex="0" aria-label="Primary Montessori, 2.5 to 6 years. Press to turn the card.">
+      <div class="pc__in">
+        <div class="pc__f">
+          <div class="pc__media"><img loading="lazy" alt="Montessori letters on a table in an Indian preschool" src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&amp;fit=crop&amp;w=900&amp;q=75"><video muted loop playsinline preload="none"></video><i class="pc__glare"></i></div>
+          <div class="pc__body"><span class="pc__age">2.5 to 6 years</span><b class="pc__num">Primary</b><h3>Pre-nursery to UKG</h3><p>Sensorial work, language, maths and culture. Three years with the same guide.</p><span class="pc__turn">Turn over &#8635;</span></div>
+        </div>
+        <div class="pc__b"><b class="pc__num">Primary</b><ul><li>Full Montessori curriculum</li><li>Reading and writing</li><li>Golden bead maths</li><li>English and Hindi</li><li>Mixed-age groups</li></ul><a class="btn btn--ink" href="#visit">Visit this program</a><span class="pc__turn">Turn back &#8634;</span></div>
+      </div>
     </article>
-    <article class="pcard" data-age="4 &ndash; 10 yr">
-      <div class="pcard__big">4&ndash;10</div>
-      <h3>After-school &amp; daycare</h3>
-      <p>For primary-school children. Pick-ups, homework help, enrichment classes, a hot snack, and time to just be a child before you get home.</p>
-      <ul><li>Abacus, chess, drawing</li><li>Handwriting</li><li>Homework support</li><li>Evening snack</li></ul>
+    <article class="pc" style="--c:#4C8DF6;--t:#E3EEFD" data-vid="47473" tabindex="0" aria-label="After school, 4 to 10 years. Press to turn the card.">
+      <div class="pc__in">
+        <div class="pc__f">
+          <div class="pc__media"><img loading="lazy" alt="Girl writing on a chalkboard in Bengaluru" src="https://images.unsplash.com/photo-1522661067900-ab829854a57f?auto=format&amp;fit=crop&amp;w=900&amp;q=75"><video muted loop playsinline preload="none"></video><i class="pc__glare"></i></div>
+          <div class="pc__body"><span class="pc__age">4 to 10 years</span><b class="pc__num">After school</b><h3>Daycare for big kids</h3><p>Pick up from school, homework, a hot snack and classes they look forward to.</p><span class="pc__turn">Turn over &#8635;</span></div>
+        </div>
+        <div class="pc__b"><b class="pc__num">After school</b><ul><li>Abacus classes</li><li>Drawing and handwriting</li><li>Homework help</li><li>Evening snack</li><li>Open till 18:30</li></ul><a class="btn btn--ink" href="#visit">Visit this program</a><span class="pc__turn">Turn back &#8634;</span></div>
+      </div>
     </article>
   </div>
 </section>
 
+<!-- A DAY: auto-playing film, one scene every 4 seconds -->
 <section class="day" id="day" aria-labelledby="day-title">
+  <svg class="dd day__d1 boil" style="--k:#FFC93C"><use href="#d-star"/></svg>
   <div class="wrap day__head">
-    <p class="kicker">A day at Unicus</p>
-    <h2 id="day-title" class="h2">Morning to <em>evening.</em></h2>
-    <p class="day__lede">A primary classroom day. Toddlers and daycare follow a gentler, parallel rhythm.</p>
+    <div><p class="kicker">A day at Unicus</p><h2 id="day-title" class="h2">Morning to <em>evening.</em></h2></div>
+    <p class="day__lede">Press play and watch a day in the primary classroom go by. Every scene moves on by itself, or tap a time to jump.</p>
   </div>
-  <ol class="wrap day__tl" id="day-tl">
-    <li><b>8:30</b><span>Arrival, shoes off, quiet greeting at the door.</span></li>
-    <li><b>9:00</b><span>Morning work cycle. Children pick their work from the shelves.</span></li>
-    <li><b>10:45</b><span>Snack, laid out together and shared at small tables.</span></li>
-    <li><b>11:15</b><span>Outdoor play, garden work, or a walk around the block.</span></li>
-    <li><b>12:30</b><span>Lunch from home, sit-down, no screens.</span></li>
-    <li><b>13:15</b><span>Rest for the younger ones, quiet reading for the older.</span></li>
-    <li><b>14:30</b><span>Afternoon work cycle, storytelling, music, art.</span></li>
-    <li><b>16:00</b><span>Pick-up, or over to after-school for working parents.</span></li>
-  </ol>
+  <div class="wrap film" id="film">
+    <div class="film__screen" id="film-screen">
+      <!-- shots are built by script.js from the DAY list -->
+      <div class="film__ov">
+        <svg class="clock" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><g class="clock__ticks"></g><line class="clock__h" x1="50" y1="50" x2="50" y2="28"/><line class="clock__m" x1="50" y1="50" x2="50" y2="14"/><circle cx="50" cy="50" r="3.5" class="clock__c"/></svg>
+        <div class="film__txt"><b class="film__time" id="film-time">8:30</b><p class="film__cap" id="film-cap">Arrival</p><p class="film__desc" id="film-desc"></p></div>
+      </div>
+      <button class="film__play" id="film-play" type="button" aria-label="Pause the day"><span class="i-pause"></span></button>
+      <span class="film__count mono" id="film-count">01 / 08</span>
+    </div>
+    <ol class="film__tl" id="film-tl"></ol>
+  </div>
 </section>
 
+<!-- ENRICHMENT: interactive activity studio -->
 <section class="enrich" id="enrich" aria-labelledby="enr-title">
-  <div class="wrap enrich__head"><p class="kicker">Enrichment</p><h2 id="enr-title" class="h2">Beyond the <em>classroom.</em></h2></div>
-  <div class="wrap enrich__grid">
-    <div class="ec"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="12" width="28" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="20" r="2.5" fill="currentColor"/><circle cx="24" cy="20" r="2.5" fill="currentColor"/><circle cx="30" cy="20" r="2.5" fill="currentColor"/><circle cx="18" cy="28" r="2.5" fill="currentColor"/><circle cx="24" cy="28" r="2.5" fill="currentColor"/><circle cx="30" cy="28" r="2.5" fill="currentColor"/></svg><h3>Abacus</h3><p>Mental maths the old-fashioned way. Builds number sense that lasts.</p></div>
-    <div class="ec"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38 L24 10 L40 38 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="36" cy="14" r="3" fill="currentColor"/></svg><h3>Drawing</h3><p>Pencil, crayon, paint &mdash; expressive, not prescriptive. One piece a week goes home.</p></div>
-    <div class="ec"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="10" width="7" height="7" fill="currentColor"/><rect x="24" y="10" width="7" height="7" fill="currentColor"/><rect x="17" y="17" width="7" height="7" fill="currentColor"/><rect x="31" y="17" width="7" height="7" fill="currentColor"/><rect x="10" y="24" width="7" height="7" fill="currentColor"/><rect x="24" y="24" width="7" height="7" fill="currentColor"/><rect x="17" y="31" width="7" height="7" fill="currentColor"/><rect x="31" y="31" width="7" height="7" fill="currentColor"/></svg><h3>Chess</h3><p>From age five. Patience, planning, losing gracefully &mdash; all of it.</p></div>
-    <div class="ec"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 36 Q 18 20, 32 24 T 42 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M38 10 L44 16 L34 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Handwriting</h3><p>Formation, slant, spacing. Fountain pens by the end.</p></div>
-    <div class="ec"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 6 C 14 16, 14 32, 24 42 C 34 32, 34 16, 24 6 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 24 H 42" stroke="currentColor" stroke-width="2"/></svg><h3>Geography</h3><p>Puzzle maps, flags, cultures. The world laid out in pieces on a rug.</p></div>
-    <div class="ec"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="14" width="24" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 22h16M16 28h16M16 34h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 14 V 8 M30 14 V 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Homework help</h3><p>For after-school. Not tuition &mdash; a quiet hour to finish and get checked.</p></div>
+  <svg class="dd enr__d1 boil" style="--k:#F25C54"><use href="#d-rain"/></svg>
+  <svg class="dd enr__d2 boil" style="--k:#8E6CEF"><use href="#d-squig"/></svg>
+  <div class="wrap enrich__head">
+    <div><p class="kicker">Activities</p><h2 id="enr-title" class="h2">Beyond the <em>classroom.</em></h2></div>
+    <p class="enrich__lede">Don't just read about them. Try each one right here, the way your child would.</p>
+  </div>
+  <div class="wrap studio" id="studio">
+    <div class="studio__nav" role="tablist" aria-label="Activities">
+      <button role="tab" aria-selected="true" data-k="abacus" style="--c:#F25C54"><b>Abacus</b><span>Count with beads</span></button>
+      <button role="tab" data-k="draw" style="--c:#F7934C"><b>Drawing</b><span>Pick a crayon</span></button>
+      <button role="tab" data-k="write" style="--c:#4CB879"><b>Handwriting</b><span>Trace the letters</span></button>
+      <button role="tab" data-k="shapes" style="--c:#4C8DF6"><b>Shapes</b><span>Fit them in</span></button>
+      <button role="tab" data-k="sums" style="--c:#8E6CEF"><b>Homework help</b><span>Quick sums</span></button>
+    </div>
+    <div class="studio__stage" id="studio-stage">
+      <div class="sp is-on" data-k="abacus">
+        <div class="sp__play"><svg class="abacus" id="abacus" viewBox="0 0 520 300" role="img" aria-label="Abacus. Click beads to count."></svg><p class="sp__out">= <b id="abacus-n">0</b></p></div>
+        <div class="sp__info"><img loading="lazy" alt="A colourful abacus" src="https://images.unsplash.com/photo-1548690596-f1722c190938?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><h3>Abacus</h3><p>Click a bead to slide it across. Each row is a place: ones, tens, hundreds. Children learn numbers by touching them first, then seeing them in their head.</p></div>
+      </div>
+      <div class="sp" data-k="draw">
+        <div class="sp__play"><canvas class="drawc" id="drawc" aria-label="Drawing board"></canvas><div class="crayons" id="crayons"></div></div>
+        <div class="sp__info"><img loading="lazy" alt="Paint trays in a preschool art class in Mumbai" src="https://images.unsplash.com/photo-1564429097439-e400382dc893?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><h3>Drawing</h3><p>Pick a crayon and draw on the board. In class it's pencil, crayon and paint, expressive, not prescriptive. One piece a week comes home.</p></div>
+      </div>
+      <div class="sp" data-k="write">
+        <div class="sp__play"><svg class="write" id="write" viewBox="0 0 520 250" aria-label="A pencil tracing the letters A a B b C c"><g class="write__lines"><line x1="10" y1="60" x2="510" y2="60"/><line x1="10" y1="120" x2="510" y2="120"/><line x1="10" y1="180" x2="510" y2="180"/><line x1="10" y1="228" x2="510" y2="228"/></g><g id="write-guide"></g><g id="write-ink"></g><g id="write-pen" class="write__pen"><use href="#d-pencil" x="-1" y="-6.5" width="70" height="13"/></g></svg><p class="sp__out" id="write-now">Tracing <b>A</b></p><button class="btn btn--ink btn--sm" id="write-again" type="button">Trace again</button></div>
+        <div class="sp__info"><img loading="lazy" alt="Girl writing on a chalkboard in Bengaluru" src="https://images.unsplash.com/photo-1522661067900-ab829854a57f?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><h3>Handwriting</h3><p>Follow the pencil as it traces each letter on the dotted guide: capital first, then small. A then a, B then b, C then c. Children trace sandpaper letters with a finger before they ever hold a pencil.</p></div>
+      </div>
+      <div class="sp" data-k="shapes">
+        <div class="sp__play"><svg class="shapes" id="shapes" viewBox="0 0 520 300" aria-label="Shape sorter. Drag each shape into its hole."></svg><p class="sp__out" id="shapes-msg">Drag each shape into its hole</p></div>
+        <div class="sp__info"><img loading="lazy" alt="Child stacking colourful blocks" src="https://images.unsplash.com/photo-1484820540004-14229fe36ca4?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><h3>Shapes</h3><p>Montessori sensorial work: feel a shape, find its place. It trains the eye and the hand together, and quietly builds early geometry.</p></div>
+      </div>
+      <div class="sp" data-k="sums">
+        <div class="sp__play"><div class="sums" id="sums"><p class="sums__q" id="sums-q">3 + 4 = ?</p><div class="sums__a" id="sums-a"></div><p class="sums__s">Stars: <b id="sums-s">0</b></p></div></div>
+        <div class="sp__info"><img loading="lazy" alt="Smiling young child" src="https://images.unsplash.com/photo-1761365361648-3968a6b588a6?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><h3>Homework help</h3><p>Not tuition. A quiet hour after school to finish the day's work and get it checked, with a gold star at the end.</p></div>
+      </div>
+    </div>
   </div>
 </section>
 
+<!-- KIDS' WALL -->
+<section class="wall" aria-labelledby="wall-title">
+  <svg class="dd wall__d1 boil" style="--k:#FFC93C"><use href="#d-sun"/></svg>
+  <svg class="dd wall__d2 boil" style="--k:#4C8DF6"><use href="#d-house"/></svg>
+  <svg class="dd wall__d3 boil" style="--k:#F25C54"><use href="#d-heart"/></svg>
+  <div class="wrap wall__head"><p class="kicker">The kids' wall</p><h2 id="wall-title" class="h2">Little faces, <em>big days.</em></h2></div>
+  <div class="wrap wall__grid" id="wall-grid">
+    <figure class="pol" style="--r:-4deg"><img loading="lazy" alt="Young girl smiling" src="https://images.unsplash.com/photo-1765181120027-5d3f8e774bca?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><figcaption>First day smiles</figcaption></figure>
+    <figure class="pol" style="--r:3deg"><img loading="lazy" alt="Little girl holding a toy camera" src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><figcaption>Little photographer</figcaption></figure>
+    <figure class="pol" style="--r:-2deg"><img loading="lazy" alt="Children's drawings on a wall" src="https://images.unsplash.com/photo-1761403942462-04b8b97f1fe9?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><figcaption>Art week</figcaption></figure>
+    <figure class="pol" style="--r:4deg"><img loading="lazy" alt="Girl with hands on her cheeks, surprised" src="https://images.unsplash.com/photo-1759143103113-6696d40598bf?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><figcaption>Story time, plot twist</figcaption></figure>
+    <figure class="pol" style="--r:-3deg"><img loading="lazy" alt="Group of children" src="https://images.unsplash.com/photo-1524069290683-0457abfe42c3?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><figcaption>Best friends club</figcaption></figure>
+    <figure class="pol" style="--r:2deg"><img loading="lazy" alt="Girl in traditional Indian attire" src="https://images.unsplash.com/photo-1774437898386-ccb4bf8ab61d?auto=format&amp;fit=crop&amp;w=700&amp;q=75"><figcaption>Dress up day</figcaption></figure>
+  </div>
+</section>
+
+<!-- CAMPUS: fly through the rooms as you scroll -->
 <section class="campus" id="campus" aria-labelledby="camp-title">
-  <div class="wrap campus__head"><p class="kicker">The campus</p><h2 id="camp-title" class="h2">Rooms you would want <em>to sit in.</em></h2><p class="campus__lede">Child-height shelves, real wood, natural light, outdoor time every day.</p></div>
-  <div class="campus__reel" id="campus-reel">
-    <figure class="cfig"><img loading="lazy" decoding="async" alt="Montessori classroom with low wooden shelves" src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=2000" onerror="this.src='https://images.pexels.com/photos/8613100/pexels-photo-8613100.jpeg?auto=compress&cs=tinysrgb&w=2000'"><figcaption>Primary classroom</figcaption></figure>
-    <figure class="cfig"><img loading="lazy" decoding="async" alt="Children at a low table" src="https://images.pexels.com/photos/8535230/pexels-photo-8535230.jpeg?auto=compress&cs=tinysrgb&w=2000" onerror="this.src='https://images.pexels.com/photos/8612960/pexels-photo-8612960.jpeg?auto=compress&cs=tinysrgb&w=2000'"><figcaption>Practical life</figcaption></figure>
-    <figure class="cfig"><img loading="lazy" decoding="async" alt="Reading corner" src="https://images.pexels.com/photos/8613313/pexels-photo-8613313.jpeg?auto=compress&cs=tinysrgb&w=2000" onerror="this.src='https://images.pexels.com/photos/8535215/pexels-photo-8535215.jpeg?auto=compress&cs=tinysrgb&w=2000'"><figcaption>Reading corner</figcaption></figure>
-    <figure class="cfig"><img loading="lazy" decoding="async" alt="Outdoor play area" src="https://images.pexels.com/photos/8613099/pexels-photo-8613099.jpeg?auto=compress&cs=tinysrgb&w=2000" onerror="this.src='https://images.pexels.com/photos/296302/pexels-photo-296302.jpeg?auto=compress&cs=tinysrgb&w=2000'"><figcaption>Outdoor hour</figcaption></figure>
-    <figure class="cfig"><img loading="lazy" decoding="async" alt="Art and drawing area" src="https://images.pexels.com/photos/8535614/pexels-photo-8535614.jpeg?auto=compress&cs=tinysrgb&w=2000" onerror="this.src='https://images.pexels.com/photos/7723591/pexels-photo-7723591.jpeg?auto=compress&cs=tinysrgb&w=2000'"><figcaption>Art corner</figcaption></figure>
-    <figure class="cfig"><img loading="lazy" decoding="async" alt="Child concentrating on Montessori material" src="https://images.pexels.com/photos/8535608/pexels-photo-8535608.jpeg?auto=compress&cs=tinysrgb&w=2000" onerror="this.src='https://images.pexels.com/photos/8613080/pexels-photo-8613080.jpeg?auto=compress&cs=tinysrgb&w=2000'"><figcaption>Concentration</figcaption></figure>
+  <div class="campus__pin" id="campus-pin">
+    <div class="campus__head"><p class="kicker">The campus</p><h2 id="camp-title" class="h2">Walk through <em>the rooms.</em></h2><p class="campus__lede">Keep scrolling. We'll take you room by room.</p></div>
+    <div class="corridor" id="corridor">
+      <figure class="cz" data-x="0"><img loading="lazy" alt="Young children at a table in a bright kindergarten classroom" src="https://images.unsplash.com/photo-1777056491418-d4ff81a4ad92?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>01</b> Our happy class</figcaption></figure>
+      <figure class="cz" data-x="-1"><img loading="lazy" alt="Preschool classroom with low shelves" src="https://images.unsplash.com/photo-1567746487267-f01cf9baae77?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>02</b> The primary classroom</figcaption></figure>
+      <figure class="cz" data-x="1"><img loading="lazy" alt="Nursery room interior" src="https://images.unsplash.com/photo-1567746455504-cb3213f8f5b8?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>03</b> The toddler room</figcaption></figure>
+      <figure class="cz" data-x="-1"><img loading="lazy" alt="Montessori letters on a table" src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>04</b> Language shelf</figcaption></figure>
+      <figure class="cz" data-x="1"><img loading="lazy" alt="Paint trays in an art class" src="https://images.unsplash.com/photo-1564429097439-e400382dc893?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>05</b> The art corner</figcaption></figure>
+      <figure class="cz" data-x="-1"><img loading="lazy" alt="Toy bins on classroom shelves" src="https://images.unsplash.com/photo-1786667395574-8121327f52c8?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>06</b> Toy library</figcaption></figure>
+      <figure class="cz" data-x="1"><img loading="lazy" alt="Children playing with toys on the floor" src="https://images.unsplash.com/photo-1578349035260-9f3d4042f1f7?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>07</b> Floor play</figcaption></figure>
+      <figure class="cz" data-x="-1"><img loading="lazy" alt="Boys playing ball on grass" src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&amp;fit=crop&amp;w=1200&amp;q=75"><figcaption><b>08</b> Outdoor play area</figcaption></figure>
+    </div>
+    <div class="campus__bar" aria-hidden="true"><span id="campus-bar"></span></div>
   </div>
 </section>
 
 <section class="parents" id="parents" aria-labelledby="par-title">
   <div class="wrap parents__grid">
-    <div><p class="kicker">Parent voices</p><h2 id="par-title" class="h2">What parents <em>tell us.</em></h2><p class="parents__lede">Pulled from our Google reviews and parent diaries. We'll send you more on request.</p></div>
+    <div><p class="kicker">Parent voices</p><h2 id="par-title" class="h2">What parents <em>tell us.</em></h2><p class="parents__lede">From our Google reviews and parent diaries.</p></div>
     <div class="parents__q">
       <div class="pqs" id="pqs">
-        <blockquote class="pq is-on"><p>&ldquo;The school is well managed, does a lot of kids activities and field trips. My two children went for play group and toddler classes.&rdquo;</p><footer><span class="av">E</span><span class="nm">Ebin M.</span><span class="fr">Google review</span></footer></blockquote>
-        <blockquote class="pq"><p>&ldquo;Caring teachers, a proper Montessori setup, and they actually listen when you call about your child's day.&rdquo;</p><footer><span class="av">P</span><span class="nm">Priya R.</span><span class="fr">Google review</span></footer></blockquote>
-        <blockquote class="pq"><p>&ldquo;We looked at seven schools around Kasthurinagar. Walking into Unicus felt different &mdash; it felt calm.&rdquo;</p><footer><span class="av">A</span><span class="nm">Arjun S.</span><span class="fr">Parent diary</span></footer></blockquote>
-        <blockquote class="pq"><p>&ldquo;My daughter walked in shy. Six months in, she greets every grown-up at the gate.&rdquo;</p><footer><span class="av">M</span><span class="nm">Meera T.</span><span class="fr">Google review</span></footer></blockquote>
+        <blockquote class="pq is-on"><img class="pq__ph" loading="lazy" alt="" src="https://images.unsplash.com/photo-1765181120027-5d3f8e774bca?auto=format&amp;fit=crop&amp;w=400&amp;q=75"><div><p>&ldquo;The school is well managed, does a lot of activities and field trips. Both my children went for play group and toddler.&rdquo;</p><footer><span class="nm">Ebin M.</span><span class="fr">Google review</span></footer></div></blockquote>
+        <blockquote class="pq"><img class="pq__ph" loading="lazy" alt="" src="https://images.unsplash.com/photo-1761365361648-3968a6b588a6?auto=format&amp;fit=crop&amp;w=400&amp;q=75"><div><p>&ldquo;Caring teachers, a proper Montessori setup, and they listen when you call about your child's day.&rdquo;</p><footer><span class="nm">Priya R.</span><span class="fr">Google review</span></footer></div></blockquote>
+        <blockquote class="pq"><img class="pq__ph" loading="lazy" alt="" src="https://images.unsplash.com/photo-1603185030522-05d4497bb180?auto=format&amp;fit=crop&amp;w=400&amp;q=75"><div><p>&ldquo;We looked at seven schools around Kasthurinagar. Walking into Unicus felt different. It felt calm.&rdquo;</p><footer><span class="nm">Arjun S.</span><span class="fr">Parent diary</span></footer></div></blockquote>
+        <blockquote class="pq"><img class="pq__ph" loading="lazy" alt="" src="https://images.unsplash.com/photo-1759143103113-6696d40598bf?auto=format&amp;fit=crop&amp;w=400&amp;q=75"><div><p>&ldquo;My daughter walked in shy. Six months in, she greets every grown up at the gate.&rdquo;</p><footer><span class="nm">Meera T.</span><span class="fr">Google review</span></footer></div></blockquote>
       </div>
       <div class="pq__bars" id="pq-bars"><button type="button" aria-label="Quote 1"><i></i></button><button type="button" aria-label="Quote 2"><i></i></button><button type="button" aria-label="Quote 3"><i></i></button><button type="button" aria-label="Quote 4"><i></i></button></div>
     </div>
   </div>
 </section>
 
+<!-- BRANCHES: live map + branch picker -->
 <section class="branches" id="branches" aria-labelledby="br-title">
-  <div class="wrap br__head"><p class="kicker">Three branches</p><h2 id="br-title" class="h2">Pick the one <em>nearest home.</em></h2></div>
-  <div class="wrap br__grid">
-    <article class="br">
-      <p class="br__n mono">01 &middot; Main</p>
-      <h3>Kasthurinagar</h3>
-      <p class="br__addr">DC 403, 3D Cross, East of NGEF Layout,<br>Kasthurinagar, Bengaluru 560016</p>
-      <dl class="br__dl"><div><dt>Phone</dt><dd><a href="tel:+919000000000">090000 00000</a></dd></div><div><dt>Hours</dt><dd>Mon&ndash;Sat, 8:30&ndash;18:30</dd></div><div><dt>Programs</dt><dd>Daycare, Toddler, Primary, After-school</dd></div></dl>
-      <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=DC+403+Kasthurinagar+Bengaluru" target="_blank" rel="noopener">Get directions &nearr;</a>
-    </article>
-    <article class="br">
-      <p class="br__n mono">02</p>
-      <h3>Krishnarajapura</h3>
-      <p class="br__addr">#B 51 Sri Mathrushri Kuteera, Samruddhi Layout,<br>Medahalli Kadugodi Rd, Bengaluru 560049</p>
-      <dl class="br__dl"><div><dt>Phone</dt><dd><a href="tel:+919000000000">090000 00000</a></dd></div><div><dt>Hours</dt><dd>Mon&ndash;Sat, 8:30&ndash;18:30</dd></div><div><dt>Programs</dt><dd>Daycare, Toddler, Primary</dd></div></dl>
-      <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Samruddhi+Layout+Medahalli+Kadugodi+Krishnarajapura+Bengaluru" target="_blank" rel="noopener">Get directions &nearr;</a>
-    </article>
-    <article class="br">
-      <p class="br__n mono">03</p>
-      <h3>Horamavu</h3>
-      <p class="br__addr">#34, HL No.230, 12th Cross, Banjara Layout,<br>Horamavu Main Rd, Bengaluru 560043</p>
-      <dl class="br__dl"><div><dt>Phone</dt><dd><a href="tel:+919000000000">090000 00000</a></dd></div><div><dt>Hours</dt><dd>Mon&ndash;Sat, 8:30&ndash;18:30</dd></div><div><dt>Programs</dt><dd>Daycare, Toddler, Primary, After-school</dd></div></dl>
-      <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Banjara+Layout+Horamavu+Bengaluru" target="_blank" rel="noopener">Get directions &nearr;</a>
-    </article>
+  <svg class="dd br__d1 boil" style="--k:#F25C54"><use href="#d-house"/></svg>
+  <div class="wrap br__head"><div><p class="kicker">Three branches</p><h2 id="br-title" class="h2">Pick the one <em>nearest home.</em></h2></div><p class="br__lede">Tap a branch to move the map.</p></div>
+  <div class="wrap bmap">
+    <div class="bmap__map">
+      <p class="bmap__ph">Loading map&hellip;</p>
+      <iframe id="bmap-frame" title="Map of Unicus Montessori, Kasthurinagar" src="https://maps.google.com/maps?q=Unicus%20Montessori%20School%2C%20DC%20403%2C%203D%20Cross%2C%20East%20of%20NGEF%20Layout%2C%20Kasthurinagar%2C%20Bengaluru%20560016&amp;z=15&amp;output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <span class="bmap__pin" id="bmap-pin">Kasthurinagar</span>
+    </div>
+    <ul class="bmap__list" id="bmap-list">
+      <li><button type="button" class="is-on" data-q="Unicus Montessori School, DC 403, 3D Cross, East of NGEF Layout, Kasthurinagar, Bengaluru 560016" data-name="Kasthurinagar" style="--c:#F25C54"><span class="b__n">01 &middot; Main</span><b>Kasthurinagar</b><span class="b__a">DC 403, 3D Cross, East of NGEF Layout, Kasthurinagar, Bengaluru 560016</span></button><div class="b__more"><a href="tel:+919000000000">090000 00000</a><span>Mon to Sat, 8:30 to 18:30</span><a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=DC+403+3D+Cross+East+of+NGEF+Layout+Kasthurinagar+Bengaluru+560016">Directions &nearr;</a></div></li>
+      <li><button type="button" data-q="Samruddhi Layout, Medahalli Kadugodi Road, Krishnarajapura, Bengaluru 560049" data-name="Krishnarajapura" style="--c:#4CB879"><span class="b__n">02</span><b>Krishnarajapura</b><span class="b__a">B 51 Sri Mathrushri Kuteera, Samruddhi Layout, Medahalli Kadugodi Rd, Bengaluru 560049</span></button><div class="b__more"><a href="tel:+919000000000">090000 00000</a><span>Mon to Sat, 8:30 to 18:30</span><a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Samruddhi+Layout+Medahalli+Kadugodi+Road+Krishnarajapura+Bengaluru+560049">Directions &nearr;</a></div></li>
+      <li><button type="button" data-q="Banjara Layout, 12th Cross, Horamavu Main Road, Bengaluru 560043" data-name="Horamavu" style="--c:#4C8DF6"><span class="b__n">03</span><b>Horamavu</b><span class="b__a">34, HL No. 230, 12th Cross, Banjara Layout, Horamavu Main Rd, Bengaluru 560043</span></button><div class="b__more"><a href="tel:+919000000000">090000 00000</a><span>Mon to Sat, 8:30 to 18:30</span><a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Banjara+Layout+12th+Cross+Horamavu+Bengaluru+560043">Directions &nearr;</a></div></li>
+    </ul>
   </div>
 </section>
 
 <section class="visit" id="visit" aria-labelledby="visit-title">
+  <svg class="dd visit__d1 boil" style="--k:#4CB879"><use href="#d-plane"/></svg>
   <div class="wrap visit__grid">
-    <div>
+    <div class="visit__copy">
       <p class="kicker">Admissions</p>
       <h2 id="visit-title" class="h2">Come <em>visit.</em></h2>
-      <p class="visit__lede">Pick a day. Walk through the rooms. Sit on the floor and watch a classroom in session. No pressure, no slide deck.</p>
+      <p class="visit__lede">Pick a morning. Walk through the rooms. Sit on the floor and watch a class in session. No pressure, no slide deck.</p>
       <ol class="visit__steps">
-        <li><b>01</b>Fill the form, or call <a href="tel:+919000000000">090000 00000</a>.</li>
-        <li><b>02</b>We pick a morning that works, you visit the branch of your choice.</li>
-        <li><b>03</b>Decide in your own time. Admission opens year-round.</li>
+        <li><b>01</b><span>Fill the form or call <a href="tel:+919000000000">090000&nbsp;00000</a></span></li>
+        <li><b>02</b><span>We fix a morning, you visit the branch you like</span></li>
+        <li><b>03</b><span>Decide in your own time. Admissions open all year</span></li>
       </ol>
     </div>
-    <form class="vform" id="visit-form" novalidate>
-      <p class="vform__h">Book a visit</p>
+    <form class="book" id="visit-form" novalidate>
+      <i class="book__spine" aria-hidden="true"></i><i class="book__corner" aria-hidden="true"></i>
+      <p class="book__tag">Visit book</p>
+      <p class="book__h">Book a visit</p>
       <div class="f2">
         <label class="fld"><span>Child's name</span><input name="child" autocomplete="off" required maxlength="60"></label>
         <label class="fld"><span>Child's age</span><input name="age" required maxlength="20" placeholder="e.g. 2 years 4 months"></label>
       </div>
       <div class="f2">
         <label class="fld"><span>Your name</span><input name="pname" autocomplete="name" required maxlength="60"></label>
-        <label class="fld"><span>Mobile number</span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" required maxlength="14" placeholder="10 digit mobile"></label>
+        <label class="fld"><span>Mobile</span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" required maxlength="14" placeholder="10 digit mobile"></label>
       </div>
       <div class="f2">
         <label class="fld"><span>Branch</span><select name="branch"><option>Kasthurinagar</option><option>Krishnarajapura</option><option>Horamavu</option><option>Not sure yet</option></select></label>
-        <label class="fld"><span>Program interest</span><select name="prog"><option>Not sure yet</option><option>Daycare (9 mo &ndash; 2 yr)</option><option>Toddler Montessori</option><option>Primary Montessori</option><option>After-school</option></select></label>
+        <label class="fld"><span>Program</span><select name="prog"><option>Not sure yet</option><option>Daycare (9 months to 2 years)</option><option>Toddler Montessori</option><option>Primary Montessori</option><option>After school</option></select></label>
       </div>
-      <label class="fld"><span>Anything we should know <i>(optional)</i></span><textarea name="note" rows="3" maxlength="400" placeholder="Allergies, siblings already with us, a preferred time &hellip;"></textarea></label>
-      <button class="btn btn--filled btn--wide" type="submit">Send on WhatsApp</button>
-      <p class="vform__status" id="vform-status" role="status" aria-live="polite"></p>
+      <label class="fld"><span>Anything we should know <i>(optional)</i></span><textarea name="note" rows="2" maxlength="400" placeholder="Allergies, siblings already with us, a preferred time..."></textarea></label>
+      <button class="btn btn--coral btn--wide" type="submit">Send on WhatsApp</button>
+      <p class="book__status" id="vform-status" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot__top">
-    <p class="foot__big" aria-hidden="true">Unicus.</p>
-    <p class="foot__tag">A complete nurturing environment for the growth and development of the whole child.</p>
+  <div class="foot__blocks">
+    <canvas class="foot__c" id="foot-3d" role="img" aria-label="Unicus spelled in toy blocks"></canvas>
   </div>
   <div class="wrap foot__grid">
-    <div class="foot__col"><p class="foot__h">Programs</p><a href="#programs">Daycare</a><a href="#programs">Toddler Montessori</a><a href="#programs">Primary Montessori</a><a href="#programs">After-school</a></div>
+    <div class="foot__col foot__about"><p class="foot__name">Unicus Montessori</p><p class="foot__tag">A complete, nurturing environment for the growth and development of the whole child.</p></div>
+    <div class="foot__col"><p class="foot__h">Programs</p><a href="#programs">Daycare</a><a href="#programs">Toddler Montessori</a><a href="#programs">Primary Montessori</a><a href="#programs">After school</a></div>
     <div class="foot__col"><p class="foot__h">Branches</p><a href="#branches">Kasthurinagar</a><a href="#branches">Krishnarajapura</a><a href="#branches">Horamavu</a></div>
-    <div class="foot__col"><p class="foot__h">Visit</p><a href="#visit">Book a visit</a><a href="mailto:contact@unicusmontessori.com">contact@unicusmontessori.com</a><a href="tel:+919000000000">090000 00000</a></div>
-    <div class="foot__col"><p class="foot__h">About</p><p class="foot__p">AMI-trained teachers. 20:1 teacher ratio. Three branches in East Bengaluru. Established to give every child a confident first step into the world.</p></div>
+    <div class="foot__col"><p class="foot__h">Contact</p><a href="#visit">Book a visit</a><a href="mailto:contact@unicusmontessori.com">contact@unicusmontessori.com</a><a href="tel:+919000000000">090000 00000</a></div>
   </div>
   <div class="wrap foot__base"><p>&copy; <span id="yr">2026</span> Unicus Montessori, Bengaluru.</p><a href="#top" class="totop" id="totop">Back to top &uarr;</a></div>
 </footer>
 
-<div class="veil" id="veil" aria-hidden="true"></div>
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/ScrollTrigger.min.js"></script>
 <script src="vendor/lenis.min.js"></script>
-<script src="script.js?v=1"></script>
-<script type="module" src="alphabet3d.js?v=1"></script>
+<script src="script.js?v=4"></script>
+<script type="module" src="toys3d.js?v=4"></script>
 </body>
 </html>
