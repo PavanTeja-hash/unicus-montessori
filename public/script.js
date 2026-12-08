@@ -171,6 +171,60 @@
 
   /* ---------- philosophy list ---------- */
   gsap.from("#philo-list li", { x: -40, opacity: 0, duration: .9, stagger: .1, ease: "power3.out", scrollTrigger: { trigger: "#philo-list", start: "top 85%", once: true } });
+  /* hover peek: the row's photo floats up big and follows the cursor */
+  (function () {
+    var list = document.getElementById("philo-list");
+    if (!list || !matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    var rows = [].slice.call(list.querySelectorAll("li"));
+    var peek = document.createElement("div");
+    peek.className = "peek";
+    peek.setAttribute("aria-hidden", "true");
+    rows.forEach(function (li) {
+      var src = li.querySelector("img").getAttribute("src").replace("w=600", "w=900");
+      var im = document.createElement("img");
+      im.src = src; im.alt = ""; im.decoding = "async";
+      peek.appendChild(im);
+    });
+    document.body.appendChild(peek);
+    var ims = [].slice.call(peek.children);
+    var xTo = gsap.quickTo(peek, "x", { duration: .7, ease: "power3.out" });
+    var yTo = gsap.quickTo(peek, "y", { duration: .7, ease: "power3.out" });
+    var rTo = gsap.quickTo(peek, "rotation", { duration: .9, ease: "power3.out" });
+    var lastX = 0, active = -1, shown = false;
+    function place(e) {
+      var r = list.getBoundingClientRect();
+      xTo(r.right + 28 + (e.clientX - r.left) / r.width * 24);
+      yTo(gsap.utils.clamp(80, innerHeight - 270, e.clientY - 125));
+      rTo(gsap.utils.clamp(-9, 9, (e.clientX - lastX) * .7)); lastX = e.clientX;
+    }
+    function show(i) {
+      if (i === active) return;
+      ims.forEach(function (im, j) {
+        gsap.to(im, j === i
+          ? { opacity: 1, scale: 1, clipPath: "inset(0% 0% 0% 0% round 18px)", duration: .75, ease: "expo.out", overwrite: true }
+          : { opacity: 0, scale: 1.12, duration: .5, ease: "power2.out", overwrite: true });
+      });
+      active = i;
+    }
+    gsap.set(peek, { xPercent: 0, yPercent: 0, scale: .4, opacity: 0 });
+    gsap.set(ims, { opacity: 0, scale: 1.12, clipPath: "inset(12% 12% 12% 12% round 18px)" });
+    rows.forEach(function (li, i) {
+      li.addEventListener("mouseenter", function (e) {
+        if (!shown) { var r = list.getBoundingClientRect(); gsap.set(peek, { x: r.right + 28, y: gsap.utils.clamp(80, innerHeight - 270, e.clientY - 125) }); lastX = e.clientX; }
+        shown = true;
+        gsap.to(peek, { scale: 1, opacity: 1, duration: .7, ease: "back.out(1.6)", overwrite: "auto" });
+        show(i);
+      });
+      li.addEventListener("mousemove", place);
+      li.addEventListener("mouseenter", place);
+    });
+    list.addEventListener("mouseleave", function () {
+      shown = false; active = -1;
+      gsap.to(peek, { scale: .4, opacity: 0, rotation: 0, duration: .45, ease: "power3.in", overwrite: "auto" });
+      gsap.to(ims, { opacity: 0, scale: 1.12, clipPath: "inset(12% 12% 12% 12% round 18px)", duration: .45, delay: .1 });
+    });
+  })();
+
   gsap.from(".philo__lead", { y: 24, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: ".philo__lead", start: "top 90%", once: true } });
 
   /* ---------- alphabet marquee, 1.25x ---------- */

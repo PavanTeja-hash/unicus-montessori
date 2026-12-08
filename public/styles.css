@@ -147,7 +147,10 @@ em{font-family:var(--f-s);font-style:italic;font-weight:400;color:var(--red)}
 .philo__list img{width:100%;height:100%;object-fit:cover}
 .philo__list li:hover{padding-left:12px;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 14%,transparent),transparent)}
 .philo__list li:hover .n{transform:rotate(-12deg) scale(1.15)}
-.philo__list li:hover figure{transform:rotate(-3deg) scale(1.25);opacity:1}
+.philo__list li:hover figure{transform:rotate(-3deg) scale(.9);opacity:.35}
+.peek{position:fixed;left:0;top:0;z-index:60;width:340px;height:250px;pointer-events:none;border-radius:18px;box-shadow:0 30px 60px -24px rgba(38,32,28,.55),0 0 0 6px #fff;background:#fff;will-change:transform,opacity}
+.peek img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:18px}
+@media (hover:none),(max-width:900px){.peek{display:none}}
 .philo__d1{width:90px;left:44%;top:8%}
 .toybox{position:relative;background:radial-gradient(ellipse at 50% 100%,#FFE7A8 0%,#FFF3CC 55%,#FFF7DF 100%);overflow:hidden;min-height:520px}
 .toybox::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(38,32,28,.09) 1.6px,transparent 1.6px);background-size:26px 26px;pointer-events:none}
